@@ -1,0 +1,31 @@
+
+
+
+// docker exec -it nexotec-postgres psql -U nexotec -d nexotecdb
+
+// docker exec -it cineflow-postgres psql -U cineflow -d cineflowdb
+
+
+
+
+
+// docker exec -it cineflow-postgres psql -U cineflow -d cineflowdb
+
+// INSERT INTO "role" ("name") VALUES ('Usuario');
+// INSERT INTO "role" ("name") VALUES ('Administrador');
+
+// INSERT INTO "role" ("name") VALUES ('Usuario');
+// INSERT INTO "role" ("name") VALUES ('Administrador')
+
+// Comandos Docker
+// docker compose up -d
+// docker logs nexotec-postgres
+// docker ps
+// docker compose stop
+// docker compose start
+
+// Ingresar a PostgreSQL dentro del contenedor
+// docker exec -it nexotec-postgres psql -U nexotec -d nexotecdb
+
+// Conectarse a PostgreSQL desde el host
+// psql -h localhost -p 5433 -U nexotec -d nexotecdb
